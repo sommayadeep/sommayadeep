@@ -10,7 +10,7 @@
   <a href="https://www.linkedin.com/in/sommayadeep-saha-127baa335/">
     <img src="https://img.shields.io/badge/LinkedIn-0a66c2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn">
   </a>
-  <a href="https://deepsfolio.vercel.app">
+  <a href="https://sommayadeep.vercel.app">
     <img src="https://img.shields.io/badge/Portfolio-0d1117?style=for-the-badge&logo=vercel&logoColor=white" alt="Portfolio">
   </a>
   <a href="mailto:sommayadeepsaha@gmail.com">
